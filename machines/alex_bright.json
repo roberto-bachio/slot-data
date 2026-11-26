@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "id": "alex_bright",
+  "name": "アレックス ブライト",
+  "maker": "ユニバーサル",
+  "ocrTitles": [
+    "アレックスブライト",
+    "アレックス ブライト"
+  ],
+  "settings": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "payout": {
+    "1": 98.8,
+    "2": 100.6,
+    "5": 103.5,
+    "6": 106.8
+  },
+  "counters": [
+    {
+      "id": "totalGames",
+      "label": "総プレイ数",
+      "section": "基本情報",
+      "ocrLabel": "総プレイ数"
+    },
+    {
+      "id": "hane",
+      "label": "羽(A・B合算)",
+      "section": "小役",
+      "ocrLabel": "羽合算回数",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "haneTori",
+      "label": "羽羽鳥(3枚役)",
+      "section": "小役",
+      "ocrLabel": "羽鳥回数",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "cherryA2",
+      "label": "チェリーA2",
+      "section": "小役",
+      "ocrLabel": "チェリーA2回数",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "cherryB",
+      "label": "チェリーB",
+      "section": "小役",
+      "ocrLabel": "チェリーB回数",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "bb",
+      "label": "BB回数",
+      "section": "ボーナス",
+      "ocrLabel": "総BB回数",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "rb",
+      "label": "RB回数",
+      "section": "ボーナス",
+      "ocrLabel": "総RB回数",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "bbGames",
+      "label": "BB中ゲーム数",
+      "section": "BB中詳細",
+      "ocrDerive": {
+        "fromRateOf": "bbHtB"
+      }
+    },
+    {
+      "id": "bbHtA",
+      "label": "BB中 羽羽鳥A",
+      "section": "BB中詳細",
+      "ocrLabel": "BB中羽鳥A回数",
+      "rateBase": "bbGames"
+    },
+    {
+      "id": "bbHtB",
+      "label": "BB中 羽羽鳥B",
+      "section": "BB中詳細",
+      "ocrLabel": "BB中羽鳥B回数",
+      "rateBase": "bbGames"
+    },
+    {
+      "id": "bbHtC",
+      "label": "BB中 羽羽鳥C",
+      "section": "BB中詳細",
+      "ocrLabel": "BB中羽鳥C回数",
+      "rateBase": "bbGames"
+    },
+    {
+      "id": "bbReach",
+      "label": "BB中 リーチ目",
+      "section": "BB中詳細",
+      "ocrLabel": "BB中リーチ目",
+      "rateBase": "bbGames"
+    },
+    {
+      "id": "rbEndTori",
+      "label": "RB終了画面 鳥アリ",
+      "section": "その他",
+      "ocrLabel": "RB特殊終了画面表示回数"
+    }
+  ],
+  "modes": [
+    {
+      "id": "normal",
+      "name": "通常時",
+      "groups": [
+        {
+          "id": "bonus",
+          "name": "ボーナス確率",
+          "trials": {
+            "plus": [
+              "totalGames"
+            ]
+          },
+          "outcomes": [
+            {
+              "counter": "bb",
+              "denoms": {
+                "1": 309.1,
+                "2": 303.4,
+                "5": 295.2,
+                "6": 287.4
+              }
+            },
+            {
+              "counter": "rb",
+              "denoms": {
+                "1": 428.3,
+                "2": 409.6,
+                "5": 366.1,
+                "6": 312.1
+              }
+            }
+          ]
+        },
+        {
+          "id": "koyaku",
+          "name": "小役確率",
+          "trials": {
+            "plus": [
+              "totalGames"
+            ]
+          },
+          "note": "分母は総プレイ数(ユニメモの表示と同じ)",
+          "outcomes": [
+            {
+              "counter": "hane",
+              "denoms": {
+                "1": 13.4,
+                "2": 13.0,
+                "5": 12.6,
+                "6": 12.2
+              }
+            },
+            {
+              "counter": "haneTori",
+              "denoms": {
+                "1": 40.5,
+                "2": 38.1,
+                "5": 39.2,
+                "6": 38.3
+              }
+            },
+            {
+              "counter": "cherryA2",
+              "denoms": {
+                "1": 39.5,
+                "2": 39.7,
+                "5": 36.3,
+                "6": 36.0
+              }
+            },
+            {
+              "counter": "cherryB",
+              "denoms": {
+                "1": 82.6,
+                "2": 82.1,
+                "5": 78.8,
+                "6": 76.7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bbIn",
+      "name": "BB中",
+      "groups": [
+        {
+          "id": "bbKoyaku",
+          "name": "BB中の小役",
+          "trials": {
+            "plus": [
+              "bbGames"
+            ]
+          },
+          "note": "分母はBB中のゲーム数",
+          "outcomes": [
+            {
+              "counter": "bbHtA",
+              "denoms": {
+                "1": 4.0,
+                "2": 3.3,
+                "5": 4.0,
+                "6": 3.3
+              }
+            },
+            {
+              "counter": "bbHtB",
+              "denoms": {
+                "1": 16.7,
+                "2": 20.0,
+                "5": 14.3,
+                "6": 16.7
+              }
+            },
+            {
+              "counter": "bbHtC",
+              "defaultZero": true,
+              "denoms": {
+                "1": 10922.7,
+                "2": 372.4,
+                "5": 744.7,
+                "6": 372.4
+              }
+            },
+            {
+              "counter": "bbReach",
+              "defaultZero": true,
+              "denoms": {
+                "1": 21845.3,
+                "2": 21845.3,
+                "5": 744.7,
+                "6": 1489.5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbEnd",
+      "name": "RB終了画面",
+      "groups": [
+        {
+          "id": "rbEnd",
+          "name": "RB終了画面(鳥アリ)",
+          "trials": {
+            "plus": [
+              "rb"
+            ]
+          },
+          "note": "RBのうち、鳥アリの終了画面が出た割合",
+          "outcomes": [
+            {
+              "counter": "rbEndTori",
+              "defaultZero": true,
+              "asPercent": true,
+              "denoms": {
+                "1": 125.0,
+                "2": 125.0,
+                "5": 125.0,
+                "6": 20.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hints": [],
+  "summary": [
+    {
+      "title": "BB回数",
+      "category": "ボーナス",
+      "detail": "設定1 1/309.1・設定2 1/303.4・設定5 1/295.2・設定6 1/287.4",
+      "support": "yes",
+      "note": "ユニメモの総BB回数(赤7BBと鳥7BBの合計)を読む",
+      "counters": [
+        "bb"
+      ],
+      "reliability": "official"
+    },
+    {
+      "title": "RB回数",
+      "category": "ボーナス",
+      "detail": "設定1 1/428.3・設定2 1/409.6・設定5 1/366.1・設定6 1/312.1",
+      "support": "yes",
+      "counters": [
+        "rb"
+      ],
+      "reliability": "official"
+    },
+    {
+      "title": "羽(A・B合算)",
+      "category": "通常時 小役",
+      "detail": "設定1 1/13.4・設定2 1/13.0・設定5 1/12.6・設定6 1/12.2",
+      "support": "yes",
+      "note": "ユニメモの羽合算回数を読む。羽A・羽Bそれぞれの確率は公表されていない",
+      "counters": [
+        "hane"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "羽羽鳥(3枚役)",
+      "category": "通常時 小役",
+      "detail": "設定1 1/40.5・設定2 1/38.1・設定5 1/39.2・設定6 1/38.3",
+      "support": "yes",
+      "note": "ユニメモの羽鳥回数を読む",
+      "counters": [
+        "haneTori"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "チェリーA2",
+      "category": "通常時 小役",
+      "detail": "設定1 1/39.5・設定2 1/39.7・設定5 1/36.3・設定6 1/36.0",
+      "support": "yes",
+      "counters": [
+        "cherryA2"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "チェリーB",
+      "category": "通常時 小役",
+      "detail": "設定1 1/82.6・設定2 1/82.1・設定5 1/78.8・設定6 1/76.7",
+      "support": "yes",
+      "counters": [
+        "cherryB"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "BB中 羽羽鳥A",
+      "category": "BB中",
+      "detail": "設定1 1/4.0・設定2 1/3.3・設定5 1/4.0・設定6 1/3.3",
+      "support": "yes",
+      "note": "偶数設定で出やすい。分母はBB中のゲーム数(ユニメモに出ないので、BB中の羽鳥の回数と確率から求める)",
+      "counters": [
+        "bbHtA"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "BB中 羽羽鳥B",
+      "category": "BB中",
+      "detail": "設定1 1/16.7・設定2 1/20.0・設定5 1/14.3・設定6 1/16.7",
+      "support": "yes",
+      "counters": [
+        "bbHtB"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "BB中 羽羽鳥C",
+      "category": "BB中",
+      "detail": "設定1 1/10922.7・設定2 1/372.4・設定5 1/744.7・設定6 1/372.4",
+      "support": "yes",
+      "note": "設定1ではほぼ出ない",
+      "counters": [
+        "bbHtC"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "BB中 リーチ目",
+      "category": "BB中",
+      "detail": "設定1 1/21845.3・設定2 1/21845.3・設定5 1/744.7・設定6 1/1489.5",
+      "support": "yes",
+      "note": "設定5・6で出やすい",
+      "counters": [
+        "bbReach"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "RB終了画面 鳥アリ",
+      "category": "示唆",
+      "detail": "設定1 0.8%・設定2 0.8%・設定5 0.8%・設定6 5.0%",
+      "support": "yes",
+      "note": "ユニメモのRB特殊終了画面表示回数を読む。設定6で出やすい",
+      "counters": [
+        "rbEndTori"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "BB中 羽A・羽B",
+      "category": "BB中",
+      "detail": "羽A 設定1 1/2.3・設定2 1/2.5・設定5 1/2.3・設定6 1/2.6、羽B 全設定 1/4.0",
+      "support": "no",
+      "note": "ユニメモに出ず、停止形での見分けも難しいため未対応"
+    },
+    {
+      "title": "赤7BB・鳥7BB(種類別)",
+      "category": "ボーナス",
+      "detail": "種類別・契機別の確率",
+      "support": "no",
+      "note": "種類別の確率がサイトの表で読み取れなかったため、総BBで判別する"
+    },
+    {
+      "title": "ボーナス同時当選期待度",
+      "category": "ボーナス当選の内訳",
+      "detail": "リプレイ 0.4%・0.4%・0.4%・0.5%、チェリーB 3.5%・3.5%・3.6%・4.1%(設定1・2・5・6)",
+      "support": "no",
+      "note": "ユニメモに出ず、成立役ごとに数える必要があるため未対応"
+    },
+    {
+      "title": "チェリーA1・ブドウ・リプレイ",
+      "category": "通常時 小役",
+      "detail": "チェリーA1 1/99.8・ブドウA/B 各1/512.0・リプレイ 1/7.3(全設定共通)",
+      "support": "no",
+      "note": "設定差がない"
+    },
+    {
+      "title": "機械割",
+      "category": "参考",
+      "detail": "設定1 98.8%・設定2 100.6%・設定5 103.5%・設定6 106.8%(完全攻略時は+1.4〜1.5%)",
+      "support": "yes",
+      "note": "判別結果の期待機械割の表示に使う",
+      "reliability": "official"
+    }
+  ],
+  "summaryUpdated": "2026-11-27"
+}

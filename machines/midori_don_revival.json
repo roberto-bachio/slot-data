@@ -3,7 +3,9 @@
   "id": "midori_don_revival",
   "name": "スマスロ 緑ドン VIVA!情熱南米編 REVIVAL",
   "maker": "ユニバーサルブロス",
-  "ocrTitles": [],
+  "ocrTitles": [
+    "緑ドン"
+  ],
   "settings": [
     1,
     2,
@@ -22,38 +24,48 @@
   },
   "counters": [
     {
+      "id": "totalGames",
+      "label": "総プレイ数",
+      "section": "基本情報",
+      "ocrLabel": "総プレイ数"
+    },
+    {
       "id": "normalGames",
       "label": "通常時ゲーム数",
-      "section": "基本情報"
+      "section": "基本情報",
+      "ocrLabel": "通常プレイ数"
+    },
+    {
+      "id": "jakuCherry",
+      "label": "弱チェリー",
+      "section": "小役",
+      "rateBase": "totalGames",
+      "ocrLabel": "弱チェリー"
+    },
+    {
+      "id": "jakuNami",
+      "label": "弱波",
+      "section": "小役",
+      "rateBase": "totalGames",
+      "ocrLabel": "弱波"
+    },
+    {
+      "id": "reachReplay",
+      "label": "リーチ目リプレイ",
+      "section": "小役",
+      "rateBase": "totalGames",
+      "ocrLabel": "リーチ目"
     },
     {
       "id": "bonusHit",
       "label": "ボーナス初当り(合算)",
-      "section": "通常時",
+      "section": "初当り",
       "rateBase": "normalGames"
     },
     {
       "id": "atHit",
       "label": "AT初当り",
-      "section": "通常時",
-      "rateBase": "normalGames"
-    },
-    {
-      "id": "jakuCherry",
-      "label": "弱チェリー",
-      "section": "通常時",
-      "rateBase": "normalGames"
-    },
-    {
-      "id": "jakuNami",
-      "label": "弱波",
-      "section": "通常時",
-      "rateBase": "normalGames"
-    },
-    {
-      "id": "reachReplay",
-      "label": "リーチ目リプレイ",
-      "section": "通常時",
+      "section": "初当り",
       "rateBase": "normalGames"
     },
     {
@@ -133,10 +145,10 @@
           "name": "小役確率",
           "trials": {
             "plus": [
-              "normalGames"
+              "totalGames"
             ]
           },
-          "note": "通常時に数える",
+          "note": "分母は総プレイ数(ユニメモの表示と同じ)",
           "outcomes": [
             {
               "counter": "jakuCherry",
@@ -247,7 +259,7 @@
       "category": "通常時 小役",
       "detail": "設定1 1/72.8・設定2 1/72.0・設定3 1/71.2・設定4 1/70.5・設定5 1/68.3・設定6 1/66.9",
       "support": "yes",
-      "note": "通常時に数える",
+      "note": "分母は総プレイ数(ユニメモの表示と同じ)。ユニメモから読める",
       "counters": [
         "jakuCherry"
       ],
@@ -258,7 +270,7 @@
       "category": "通常時 小役",
       "detail": "設定1 1/109.2・設定2 1/107.4・設定3 1/105.7・設定4 1/104.0・設定5 1/102.4・設定6 1/99.3",
       "support": "yes",
-      "note": "通常時に数える",
+      "note": "分母は総プレイ数(ユニメモの表示と同じ)。ユニメモから読める",
       "counters": [
         "jakuNami"
       ],
@@ -269,11 +281,18 @@
       "category": "通常時 小役",
       "detail": "設定1 1/2978.9・設定2 1/2978.9・設定3 1/2520.6・設定4 1/2520.6・設定5 1/2048.0・設定6 1/2048.0",
       "support": "yes",
-      "note": "通常時に数える",
+      "note": "分母は総プレイ数(ユニメモの表示と同じ)。ユニメモから読める",
       "counters": [
         "reachReplay"
       ],
       "reliability": "matched"
+    },
+    {
+      "title": "強チェリー・強波・チャンス目",
+      "category": "通常時 小役",
+      "detail": "強チェリー 1/327.7・強波 1/436.9・チャンス目 1/218.5(全設定共通)",
+      "support": "no",
+      "note": "設定差がない"
     },
     {
       "title": "確定系の示唆",
@@ -312,5 +331,6 @@
       "reliability": "official"
     }
   ],
-  "summaryUpdated": "2026-11-18"
+  "summaryUpdated": "2026-11-27",
+  "version": 2
 }

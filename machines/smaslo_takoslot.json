@@ -3,7 +3,9 @@
   "id": "smaslo_takoslot",
   "name": "スマスロ タコスロ",
   "maker": "ユニバーサルブロス",
-  "ocrTitles": [],
+  "ocrTitles": [
+    "タコスロ"
+  ],
   "settings": [
     1,
     2,
@@ -19,38 +21,49 @@
   "counters": [
     {
       "id": "totalGames",
-      "label": "総ゲーム数",
-      "section": "基本情報"
+      "label": "通常時ゲーム数",
+      "section": "基本情報",
+      "ocrLabel": "通常時プレイ数"
     },
     {
       "id": "bb",
       "label": "BB回数",
-      "section": "通常時",
-      "rateBase": "totalGames"
+      "section": "基本情報",
+      "rateBase": "totalGames",
+      "ocrDerive": {
+        "sumOf": [
+          "白7BIG BONUS回数",
+          "タコBIG BONUS回数"
+        ]
+      }
     },
     {
       "id": "rb",
       "label": "RB回数",
-      "section": "通常時",
-      "rateBase": "totalGames"
+      "section": "基本情報",
+      "rateBase": "totalGames",
+      "ocrLabel": "REG BONUS回数"
     },
     {
       "id": "plum",
       "label": "プラム",
-      "section": "通常時",
-      "rateBase": "totalGames"
+      "section": "小役",
+      "rateBase": "totalGames",
+      "ocrLabel": "プラム回数"
     },
     {
       "id": "suika",
       "label": "スイカ(合算)",
-      "section": "通常時",
-      "rateBase": "totalGames"
+      "section": "小役",
+      "rateBase": "totalGames",
+      "ocrLabel": "スイカ合算回数"
     },
     {
       "id": "cherry",
       "label": "チェリー(合算)",
-      "section": "通常時",
-      "rateBase": "totalGames"
+      "section": "小役",
+      "rateBase": "totalGames",
+      "ocrLabel": "チェリー合算回数"
     },
     {
       "id": "bbEndNight0",
@@ -100,7 +113,7 @@
               "totalGames"
             ]
           },
-          "note": "分母は総ゲーム数。スイカ・チェリーはA・Bなどの合算",
+          "note": "分母は通常時ゲーム数(ボーナス中を除く)。スイカ・チェリーはA・Bなどの合算",
           "outcomes": [
             {
               "counter": "plum",
@@ -153,7 +166,8 @@
       "counters": [
         "bb"
       ],
-      "reliability": "official"
+      "reliability": "official",
+      "note": "ユニメモの白7BIGとタコBIGの回数を足して数える(種類別の確率は公表されていないため合算で判別)"
     },
     {
       "title": "RB回数",
@@ -170,7 +184,7 @@
       "category": "通常時 小役",
       "detail": "設定1 1/9.8・設定2 1/9.7・設定5 1/9.4・設定6 1/9.0",
       "support": "yes",
-      "note": "分母は総ゲーム数。スイカ・チェリーはA・Bなどの合算",
+      "note": "分母は通常時ゲーム数(ボーナス中を除く)。スイカ・チェリーはA・Bなどの合算",
       "counters": [
         "plum"
       ],
@@ -181,7 +195,7 @@
       "category": "通常時 小役",
       "detail": "設定1 1/60.0・設定2 1/56.2・設定5 1/53.0・設定6 1/50.0",
       "support": "yes",
-      "note": "分母は総ゲーム数。スイカ・チェリーはA・Bなどの合算",
+      "note": "分母は通常時ゲーム数(ボーナス中を除く)。スイカ・チェリーはA・Bなどの合算",
       "counters": [
         "suika"
       ],
@@ -192,7 +206,7 @@
       "category": "通常時 小役",
       "detail": "設定1 1/22.9・設定2 1/21.9・設定5 1/21.0・設定6 1/20.1",
       "support": "yes",
-      "note": "分母は総ゲーム数。スイカ・チェリーはA・Bなどの合算",
+      "note": "分母は通常時ゲーム数(ボーナス中を除く)。スイカ・チェリーはA・Bなどの合算",
       "counters": [
         "cherry"
       ],
@@ -246,5 +260,6 @@
       "reliability": "official"
     }
   ],
-  "summaryUpdated": "2026-11-18"
+  "summaryUpdated": "2026-11-27",
+  "version": 2
 }

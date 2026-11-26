@@ -27,70 +27,60 @@
       "section": "基本情報"
     },
     {
-      "id": "bb",
-      "label": "BB回数",
-      "ocrLabel": "総BB回数",
-      "section": "基本情報",
-      "rateBase": "totalGames"
-    },
-    {
-      "id": "rb",
-      "label": "RB回数",
-      "ocrLabel": "総RB回数",
-      "section": "基本情報",
-      "rateBase": "totalGames"
-    },
-    {
       "id": "bellA",
       "label": "ベルA",
-      "ocrLabel": "ベルA回数",
-      "section": "通常中小役",
+      "ocrLabel": "ベルA",
+      "section": "小役",
       "rateBase": "totalGames"
     },
     {
       "id": "bellB",
       "label": "ベルB",
-      "ocrLabel": "ベルB回数",
-      "section": "通常中小役",
+      "ocrLabel": "ベルB",
+      "section": "小役",
       "rateBase": "totalGames"
     },
     {
-      "id": "suikaA",
-      "label": "スイカA",
-      "ocrLabel": "スイカA回数",
-      "section": "通常中小役",
-      "rateBase": "totalGames"
-    },
-    {
-      "id": "suikaB",
-      "label": "スイカB",
-      "ocrLabel": "スイカB回数",
-      "section": "通常中小役",
+      "id": "suika",
+      "label": "スイカ(A・B合算)",
+      "ocrLabel": "スイカ",
+      "section": "小役",
       "rateBase": "totalGames"
     },
     {
       "id": "cherryB",
       "label": "チェリーB",
-      "ocrLabel": "チェリーB回数",
-      "section": "通常中小役",
+      "ocrLabel": "チェリーB",
+      "section": "小役",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "bb",
+      "label": "BB回数",
+      "ocrLabel": "総BB回数",
+      "section": "ボーナス関連",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "rb",
+      "label": "RB回数",
+      "ocrLabel": "RB回数",
+      "section": "ボーナス関連",
       "rateBase": "totalGames"
     },
     {
       "id": "bbBellA",
       "label": "BB中 ベルA",
-      "ocrLabel": "ベルA回数",
       "section": "BB中小役"
     },
     {
       "id": "bbBellB",
       "label": "BB中 ベルB(下段)",
-      "ocrLabel": "ベルB回数",
       "section": "BB中小役"
     },
     {
       "id": "bbBellC",
       "label": "BB中 ベルC(上段)",
-      "ocrLabel": "ベルC回数",
       "section": "BB中小役"
     },
     {
@@ -172,21 +162,12 @@
               }
             },
             {
-              "counter": "suikaA",
+              "counter": "suika",
               "denoms": {
-                "1": 108.3,
-                "2": 109.6,
-                "5": 99.6,
-                "6": 101.9
-              }
-            },
-            {
-              "counter": "suikaB",
-              "denoms": {
-                "1": 322.8,
-                "2": 329.3,
-                "5": 296.5,
-                "6": 303.4
+                "1": 81.1,
+                "2": 82.2,
+                "5": 74.6,
+                "6": 76.3
               }
             },
             {
@@ -327,13 +308,24 @@
       "reliability": "matched"
     },
     {
+      "title": "スイカ(A・B合算)",
+      "category": "通常時 小役",
+      "detail": "設定1 1/81.1・設定2 1/82.2・設定5 1/74.6・設定6 1/76.3",
+      "support": "yes",
+      "note": "ユニメモはスイカをまとめて表示するため、A・Bの確率から計算した合算で判別する",
+      "counters": [
+        "suika"
+      ],
+      "reliability": "matched"
+    },
+    {
       "title": "スイカA",
       "category": "通常時 小役",
       "detail": "設定1 1/108.3・設定2 1/109.6・設定5 1/99.6・設定6 1/101.9",
-      "support": "yes",
-      "note": "設定5が最も出やすい",
+      "support": "partial",
+      "note": "ユニメモでA・Bが分かれないため、合算で判別する",
       "counters": [
-        "suikaA"
+        "suika"
       ],
       "reliability": "matched"
     },
@@ -341,10 +333,10 @@
       "title": "スイカB",
       "category": "通常時 小役",
       "detail": "設定1 1/322.8・設定2 1/329.3・設定5 1/296.5・設定6 1/303.4",
-      "support": "yes",
-      "note": "設定5が最も出やすい",
+      "support": "partial",
+      "note": "ユニメモでA・Bが分かれないため、合算で判別する",
       "counters": [
-        "suikaB"
+        "suika"
       ],
       "reliability": "matched"
     },
@@ -364,7 +356,7 @@
       "category": "BB中",
       "detail": "設定1 1/7.0・設定2 1/5.8・設定5 1/7.0・設定6 1/5.8",
       "support": "yes",
-      "note": "偶数設定で出やすい(分母はBB中のベルとバラけ目の合計)",
+      "note": "偶数設定で出やすい(分母はBB中のベルとバラけ目の合計)。ユニメモの確率は分母が違うため、カウンタで数える",
       "counters": [
         "bbBellB"
       ],
@@ -375,7 +367,7 @@
       "category": "BB中",
       "detail": "設定1 1/36.0・設定2 1/36.0・設定5 1/24.3・設定6 1/24.3",
       "support": "yes",
-      "note": "設定5・6で出やすい",
+      "note": "設定5・6で出やすい。ユニメモの確率は分母が違うため、カウンタで数える",
       "counters": [
         "bbBellC"
       ],
@@ -430,6 +422,6 @@
       "reliability": "official"
     }
   ],
-  "summaryUpdated": "2026-11-18",
-  "version": 2
+  "summaryUpdated": "2026-11-27",
+  "version": 3
 }

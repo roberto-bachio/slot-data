@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-18",
+  "updated": "2026-11-27",
   "machines": [
     {
       "id": "smaslo_hanabi",
@@ -127,14 +127,13 @@
         6
       ],
       "file": "machines/smaslo_thunder_v.json",
-      "version": 2,
-      "ocrVerified": false,
+      "version": 3,
+      "ocrVerified": true,
       "keywords": [
         "サンダー",
         "サンダーV",
         "THUNDER"
       ],
-      "note": "画像取り込みの項目名は仮",
       "summary": true,
       "introduced": "2026-03-02"
     },
@@ -876,14 +875,13 @@
         6
       ],
       "file": "machines/smaslo_takoslot.json",
-      "version": 1,
-      "ocrVerified": false,
+      "version": 2,
+      "ocrVerified": true,
       "keywords": [
         "タコスロ",
         "たこすろ",
         "TAKO"
       ],
-      "note": "カウンタ専用",
       "introduced": "2026-09-07",
       "summary": true
     },
@@ -1149,7 +1147,7 @@
         6
       ],
       "file": "machines/midori_don_revival.json",
-      "version": 1,
+      "version": 2,
       "ocrVerified": false,
       "keywords": [
         "緑ドン",
@@ -1157,7 +1155,7 @@
         "ドンちゃん",
         "南米編"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆はカウンタで数える",
       "introduced": "2025-05-07",
       "summary": true
     },
@@ -1183,6 +1181,27 @@
       ],
       "note": "カウンタ専用・初当り確率と確定系の示唆",
       "introduced": "2025-10-06",
+      "summary": true
+    },
+    {
+      "id": "alex_bright",
+      "name": "アレックス ブライト",
+      "maker": "ユニバーサル",
+      "settings": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "file": "machines/alex_bright.json",
+      "version": 1,
+      "ocrVerified": false,
+      "keywords": [
+        "アレックス",
+        "ブライト",
+        "ALEX"
+      ],
+      "introduced": "2025-07-07",
       "summary": true
     }
   ]
