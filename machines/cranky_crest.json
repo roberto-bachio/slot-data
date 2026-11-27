@@ -68,15 +68,16 @@
       "rateBase": "totalGames"
     },
     {
+      "id": "cherryA",
+      "label": "チェリーA",
+      "section": "小役",
+      "rateBase": "totalGames",
+      "ocrLabel": "チェリーA"
+    },
+    {
       "id": "cherryB",
       "label": "チェリーB",
       "ocrLabel": "チェリーB",
-      "section": "小役",
-      "rateBase": "totalGames"
-    },
-    {
-      "id": "cherryA",
-      "label": "チェリーA",
       "section": "小役",
       "rateBase": "totalGames"
     },
@@ -606,7 +607,7 @@
       "category": "通常時 小役",
       "detail": "設定1 1/72.8・設定2 1/72.8・設定5 1/72.7・設定6 1/72.7",
       "support": "yes",
-      "note": "設定差はごくわずか。カウンタで数える",
+      "note": "ユニメモのチェリーAを読む。設定差はごくわずか",
       "counters": [
         "cherryA"
       ],
@@ -750,5 +751,5 @@
     }
   ],
   "summaryUpdated": "2026-11-18",
-  "version": 2
+  "version": 3
 }

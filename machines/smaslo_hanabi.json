@@ -74,6 +74,13 @@
       "rateBase": "totalGames"
     },
     {
+      "id": "cherryA1",
+      "label": "チェリーA1",
+      "section": "通常中小役",
+      "rateBase": "totalGames",
+      "ocrLabel": "チェリーA1回数"
+    },
+    {
       "id": "cherryA2",
       "label": "チェリーA2",
       "ocrLabel": "チェリーA2回数",
@@ -142,12 +149,6 @@
       "label": "RB終了画面ピース",
       "ocrLabel": "RB終了画面ピース表示回数",
       "section": "その他"
-    },
-    {
-      "id": "cherryA1",
-      "label": "チェリーA1",
-      "section": "通常中小役",
-      "rateBase": "totalGames"
     },
     {
       "id": "cherryBBonus",
@@ -563,7 +564,7 @@
       "category": "通常時 小役",
       "detail": "設定1 1/99.4・設定2 1/99.4・設定5 1/99.4・設定6 1/99.3",
       "support": "yes",
-      "note": "設定差はほぼない(赤7BBとの同時当選あり)",
+      "note": "ユニメモのチェリーA1回数を読む。設定差はほぼない(赤7BBとの同時当選あり)",
       "counters": [
         "cherryA1"
       ],
@@ -748,6 +749,6 @@
       "reliability": "official"
     }
   ],
-  "summaryUpdated": "2026-11-18",
-  "version": 3
+  "summaryUpdated": "2026-11-28",
+  "version": 4
 }
