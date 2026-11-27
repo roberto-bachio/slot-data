@@ -22,7 +22,8 @@
         "HANABI"
       ],
       "summary": true,
-      "introduced": "2026-02-02"
+      "introduced": "2026-02-02",
+      "ocr": true
     },
     {
       "id": "shin_hanabi",
@@ -36,7 +37,7 @@
       ],
       "file": "machines/shin_hanabi.json",
       "version": 2,
-      "ocrVerified": false,
+      "ocrVerified": true,
       "keywords": [
         "ハナビ",
         "花火",
@@ -46,7 +47,8 @@
       ],
       "summary": true,
       "introduced": "2021-07-05",
-      "note": "検定切れ(2024-07)"
+      "note": "検定切れ(2024-07)",
+      "ocr": true
     },
     {
       "id": "versus_revise",
@@ -60,7 +62,7 @@
       ],
       "file": "machines/versus_revise.json",
       "version": 2,
-      "ocrVerified": false,
+      "ocrVerified": true,
       "keywords": [
         "バーサス",
         "リヴァイズ",
@@ -69,7 +71,8 @@
       ],
       "summary": true,
       "introduced": "2022-01-11",
-      "note": "検定切れ(2025-01)"
+      "note": "検定切れ(2025-01)",
+      "ocr": true
     },
     {
       "id": "new_getter_mouse",
@@ -83,7 +86,7 @@
       ],
       "file": "machines/new_getter_mouse.json",
       "version": 2,
-      "ocrVerified": false,
+      "ocrVerified": true,
       "keywords": [
         "ゲッターマウス",
         "ゲッタマ",
@@ -92,7 +95,8 @@
       ],
       "summary": true,
       "introduced": "2022-07-04",
-      "note": "検定切れ(2025-07)"
+      "note": "検定切れ(2025-07)",
+      "ocr": true
     },
     {
       "id": "cranky_crest",
@@ -106,7 +110,7 @@
       ],
       "file": "machines/cranky_crest.json",
       "version": 2,
-      "ocrVerified": false,
+      "ocrVerified": true,
       "keywords": [
         "クランキー",
         "クレスト",
@@ -114,7 +118,8 @@
         "CRANKY"
       ],
       "summary": true,
-      "introduced": "2023-12-04"
+      "introduced": "2023-12-04",
+      "ocr": true
     },
     {
       "id": "smaslo_thunder_v",
@@ -135,7 +140,8 @@
         "THUNDER"
       ],
       "summary": true,
-      "introduced": "2026-03-02"
+      "introduced": "2026-03-02",
+      "ocr": true
     },
     {
       "id": "im_juggler_ex",
@@ -159,9 +165,10 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用・検定切れ(2023-12)",
+      "note": "検定切れ(2023-12)",
       "summary": true,
-      "introduced": "2020-12-14"
+      "introduced": "2020-12-14",
+      "ocr": false
     },
     {
       "id": "neo_im_juggler_ex",
@@ -184,9 +191,9 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用",
       "summary": true,
-      "introduced": "2025-09-01"
+      "introduced": "2025-09-01",
+      "ocr": false
     },
     {
       "id": "my_juggler_v",
@@ -210,9 +217,10 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用・検定切れ(2024-12)",
+      "note": "検定切れ(2024-12)",
       "introduced": "2021-12-06",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "funky_juggler_2",
@@ -235,9 +243,10 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用・検定切れ(2024-10)",
+      "note": "検定切れ(2024-10)",
       "summary": true,
-      "introduced": "2021-10-04"
+      "introduced": "2021-10-04",
+      "ocr": false
     },
     {
       "id": "happy_juggler_v3",
@@ -261,9 +270,10 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用・検定切れ(2025-10)",
+      "note": "検定切れ(2025-10)",
       "summary": true,
-      "introduced": "2022-10-24"
+      "introduced": "2022-10-24",
+      "ocr": false
     },
     {
       "id": "gogo_juggler_3",
@@ -287,9 +297,10 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用・検定切れ(2026-07)",
+      "note": "検定切れ(2026-07)",
       "summary": true,
-      "introduced": "2023-07-03"
+      "introduced": "2023-07-03",
+      "ocr": false
     },
     {
       "id": "juggler_girls_ss",
@@ -313,9 +324,9 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用",
       "summary": true,
-      "introduced": "2024-04-08"
+      "introduced": "2024-04-08",
+      "ocr": false
     },
     {
       "id": "mr_juggler",
@@ -338,9 +349,9 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用",
       "summary": true,
-      "introduced": "2024-07-22"
+      "introduced": "2024-07-22",
+      "ocr": false
     },
     {
       "id": "ultra_miracle_juggler",
@@ -363,9 +374,10 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用・ボーナス確率のみ",
+      "note": "ボーナス確率のみ",
       "summary": true,
-      "introduced": "2024-12-02"
+      "introduced": "2024-12-02",
+      "ocr": false
     },
     {
       "id": "king_hanahana_30",
@@ -388,9 +400,10 @@
         "ハナハナ",
         "HANAHANA"
       ],
-      "note": "カウンタ専用・ボーナス確率とREG終了時ランプ・検定切れ(2026-03)",
+      "note": "ボーナス確率とREG終了時ランプ・検定切れ(2026-03)",
       "summary": true,
-      "introduced": "2023-03-20"
+      "introduced": "2023-03-20",
+      "ocr": false
     },
     {
       "id": "dragon_hanahana_senko_30",
@@ -414,9 +427,10 @@
         "ハナハナ",
         "HANAHANA"
       ],
-      "note": "カウンタ専用・ボーナス確率とREG終了時ランプ",
+      "note": "ボーナス確率とREG終了時ランプ",
       "summary": true,
-      "introduced": "2023-12-18"
+      "introduced": "2023-12-18",
+      "ocr": false
     },
     {
       "id": "star_hanahana_30",
@@ -439,9 +453,10 @@
         "ハナハナ",
         "HANAHANA"
       ],
-      "note": "カウンタ専用・ボーナス確率とREG終了時ランプ",
+      "note": "ボーナス確率とREG終了時ランプ",
       "summary": true,
-      "introduced": "2025-01-06"
+      "introduced": "2025-01-06",
+      "ocr": false
     },
     {
       "id": "hanahana_houoh_tensho_30",
@@ -465,9 +480,10 @@
         "ハナハナ",
         "HANAHANA"
       ],
-      "note": "カウンタ専用・ボーナス確率のみ・検定切れ(2025-01)",
+      "note": "ボーナス確率のみ・検定切れ(2025-01)",
       "summary": true,
-      "introduced": "2022-01-24"
+      "introduced": "2022-01-24",
+      "ocr": false
     },
     {
       "id": "smaslo_monkey_turn_v",
@@ -489,9 +505,10 @@
         "モンキーターン5",
         "MONKEY"
       ],
-      "note": "カウンタ専用・AT初当り確率のみ",
+      "note": "AT初当り確率のみ",
       "summary": true,
-      "introduced": "2023-12-04"
+      "introduced": "2023-12-04",
+      "ocr": false
     },
     {
       "id": "disc_up_2",
@@ -511,9 +528,10 @@
         "ディスク",
         "DISCUP"
       ],
-      "note": "カウンタ専用・検定切れ(2025-01)",
+      "note": "検定切れ(2025-01)",
       "summary": true,
-      "introduced": "2022-01-24"
+      "introduced": "2022-01-24",
+      "ocr": false
     },
     {
       "id": "disc_up_ultraremix",
@@ -534,9 +552,9 @@
         "ウルリミ",
         "DISCUP"
       ],
-      "note": "カウンタ専用",
       "summary": true,
-      "introduced": "2025-01-20"
+      "introduced": "2025-01-20",
+      "ocr": false
     },
     {
       "id": "fujiko_bt",
@@ -558,9 +576,9 @@
         "ルパン",
         "FUJIKO"
       ],
-      "note": "カウンタ専用",
       "summary": true,
-      "introduced": "2025-12-22"
+      "introduced": "2025-12-22",
+      "ocr": false
     },
     {
       "id": "kerotto_5_bt",
@@ -582,9 +600,9 @@
         "けろっと",
         "KEROT"
       ],
-      "note": "カウンタ専用",
       "summary": true,
-      "introduced": "2026-07-06"
+      "introduced": "2026-07-06",
+      "ocr": false
     },
     {
       "id": "smaslo_hokuto",
@@ -605,9 +623,10 @@
         "ほくと",
         "HOKUTO"
       ],
-      "note": "カウンタ専用・初当りと小役確率、確定系の示唆・検定切れ(2026-04)",
+      "note": "初当りと小役確率、確定系の示唆・検定切れ(2026-04)",
       "summary": true,
-      "introduced": "2023-04-03"
+      "introduced": "2023-04-03",
+      "ocr": false
     },
     {
       "id": "smaslo_kabaneri_unato",
@@ -630,9 +649,10 @@
         "うなと",
         "KABANERI"
       ],
-      "note": "カウンタ専用・初当りと下段ベル、確定系の示唆",
+      "note": "初当りと下段ベル、確定系の示唆",
       "summary": true,
-      "introduced": "2026-03-02"
+      "introduced": "2026-03-02",
+      "ocr": false
     },
     {
       "id": "tokyo_ghoul",
@@ -655,9 +675,10 @@
         "トーキョーグール",
         "GHOUL"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "summary": true,
-      "introduced": "2025-02-03"
+      "introduced": "2025-02-03",
+      "ocr": false
     },
     {
       "id": "lycoris_recoil",
@@ -679,9 +700,10 @@
         "リコリス",
         "LYCORIS"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "summary": true,
-      "introduced": "2026-09-07"
+      "introduced": "2026-09-07",
+      "ocr": false
     },
     {
       "id": "hokuto_tensei_2",
@@ -704,9 +726,10 @@
         "転生の章",
         "てんせい"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "summary": true,
-      "introduced": "2026-01-05"
+      "introduced": "2026-01-05",
+      "ocr": false
     },
     {
       "id": "sengoku_otome_5",
@@ -728,9 +751,10 @@
         "乙女",
         "おとめ"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "summary": true,
-      "introduced": "2026-06-08"
+      "introduced": "2026-06-08",
+      "ocr": false
     },
     {
       "id": "monhun_rise_sunbreak",
@@ -753,9 +777,10 @@
         "ライズ",
         "サンブレイク"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "summary": true,
-      "introduced": "2026-10-05"
+      "introduced": "2026-10-05",
+      "ocr": false
     },
     {
       "id": "my_juggler_6",
@@ -780,9 +805,10 @@
         "ジャグラー",
         "JUGGLER"
       ],
-      "note": "カウンタ専用・ボーナス確率のみ",
+      "note": "ボーナス確率のみ",
       "introduced": "2026-10-05",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "new_king_hanahana_v30",
@@ -807,9 +833,10 @@
         "ハナハナ",
         "HANAHANA"
       ],
-      "note": "カウンタ専用・ボーナス確率のみ・設定Vは「設定5」と表示",
+      "note": "ボーナス確率のみ・設定Vは「設定5」と表示",
       "introduced": "2026-01-05",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "smart_dragon_hanahana_senko",
@@ -834,9 +861,10 @@
         "ハナハナ",
         "HANAHANA"
       ],
-      "note": "カウンタ専用・ボーナス確率とREG終了時ランプ(-30版と同じ数値)",
+      "note": "ボーナス確率とREG終了時ランプ(-30版と同じ数値)",
       "introduced": "2024-03-18",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "smart_star_hanahana",
@@ -860,9 +888,10 @@
         "ハナハナ",
         "HANAHANA"
       ],
-      "note": "カウンタ専用・ボーナス確率とREG終了時ランプ(-30版と同じ数値)",
+      "note": "ボーナス確率とREG終了時ランプ(-30版と同じ数値)",
       "introduced": "2025-01-20",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "smaslo_takoslot",
@@ -883,7 +912,8 @@
         "TAKO"
       ],
       "introduced": "2026-09-07",
-      "summary": true
+      "summary": true,
+      "ocr": true
     },
     {
       "id": "sao2",
@@ -906,9 +936,10 @@
         "ソードアート",
         "ソードアートオンライン"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2026-06-08",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "enen_2",
@@ -931,9 +962,10 @@
         "えんえん",
         "炎炎2"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2026-02-02",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "seiya_ougon",
@@ -956,9 +988,10 @@
         "星矢",
         "黄金十二宮"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2026-11-02",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "gojieva_2",
@@ -981,9 +1014,10 @@
         "ゴジラ",
         "エヴァンゲリオン"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2026-11-02",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "valvrave_2",
@@ -1005,9 +1039,10 @@
         "ヴヴヴ2",
         "ヴァルヴレイヴ2"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2025-11-04",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "toaru_index_2",
@@ -1030,9 +1065,10 @@
         "インデックス",
         "インデックス2"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2026-08-03",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "smaslo_hokuto_muso",
@@ -1055,9 +1091,10 @@
         "ほくとむそう",
         "無双"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2024-07-08",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "smaslo_monhun_rise",
@@ -1080,9 +1117,10 @@
         "モンスターハンター",
         "ライズ"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2024-11-18",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "smart_cho_hanamatsuri",
@@ -1105,9 +1143,9 @@
         "スマート沖スロ",
         "ハナハナ"
       ],
-      "note": "カウンタ専用",
       "introduced": "2024-11-18",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "lupin_daikoukai",
@@ -1130,9 +1168,10 @@
         "大航海者",
         "るぱん"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2024-12-02",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "midori_don_revival",
@@ -1157,7 +1196,8 @@
       ],
       "note": "初当り確率と確定系の示唆はカウンタで数える",
       "introduced": "2025-05-07",
-      "summary": true
+      "summary": true,
+      "ocr": true
     },
     {
       "id": "zenigata_5",
@@ -1179,9 +1219,10 @@
         "ぜにがた",
         "銭形5"
       ],
-      "note": "カウンタ専用・初当り確率と確定系の示唆",
+      "note": "初当り確率と確定系の示唆",
       "introduced": "2025-10-06",
-      "summary": true
+      "summary": true,
+      "ocr": false
     },
     {
       "id": "alex_bright",
@@ -1195,14 +1236,15 @@
       ],
       "file": "machines/alex_bright.json",
       "version": 1,
-      "ocrVerified": false,
+      "ocrVerified": true,
       "keywords": [
         "アレックス",
         "ブライト",
         "ALEX"
       ],
       "introduced": "2025-07-07",
-      "summary": true
+      "summary": true,
+      "ocr": true
     }
   ]
 }
