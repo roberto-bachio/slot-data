@@ -23,7 +23,8 @@
       ],
       "summary": true,
       "introduced": "2026-02-02",
-      "ocr": true
+      "ocr": true,
+      "added": "2026-11-16"
     },
     {
       "id": "shin_hanabi",
@@ -48,7 +49,8 @@
       "summary": true,
       "introduced": "2021-07-05",
       "note": "検定切れ(2024-07)",
-      "ocr": true
+      "ocr": true,
+      "added": "2026-11-16"
     },
     {
       "id": "versus_revise",
@@ -72,7 +74,8 @@
       "summary": true,
       "introduced": "2022-01-11",
       "note": "検定切れ(2025-01)",
-      "ocr": true
+      "ocr": true,
+      "added": "2026-11-16"
     },
     {
       "id": "new_getter_mouse",
@@ -96,7 +99,8 @@
       "summary": true,
       "introduced": "2022-07-04",
       "note": "検定切れ(2025-07)",
-      "ocr": true
+      "ocr": true,
+      "added": "2026-11-16"
     },
     {
       "id": "cranky_crest",
@@ -119,7 +123,8 @@
       ],
       "summary": true,
       "introduced": "2023-12-04",
-      "ocr": true
+      "ocr": true,
+      "added": "2026-11-16"
     },
     {
       "id": "smaslo_thunder_v",
@@ -141,7 +146,8 @@
       ],
       "summary": true,
       "introduced": "2026-03-02",
-      "ocr": true
+      "ocr": true,
+      "added": "2026-11-16"
     },
     {
       "id": "im_juggler_ex",
@@ -168,7 +174,8 @@
       "note": "検定切れ(2023-12)",
       "summary": true,
       "introduced": "2020-12-14",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "neo_im_juggler_ex",
@@ -193,7 +200,8 @@
       ],
       "summary": true,
       "introduced": "2025-09-01",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "my_juggler_v",
@@ -220,7 +228,8 @@
       "note": "検定切れ(2024-12)",
       "introduced": "2021-12-06",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "funky_juggler_2",
@@ -246,7 +255,8 @@
       "note": "検定切れ(2024-10)",
       "summary": true,
       "introduced": "2021-10-04",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "happy_juggler_v3",
@@ -273,7 +283,8 @@
       "note": "検定切れ(2025-10)",
       "summary": true,
       "introduced": "2022-10-24",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "gogo_juggler_3",
@@ -300,7 +311,8 @@
       "note": "検定切れ(2026-07)",
       "summary": true,
       "introduced": "2023-07-03",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "juggler_girls_ss",
@@ -326,7 +338,8 @@
       ],
       "summary": true,
       "introduced": "2024-04-08",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "mr_juggler",
@@ -351,7 +364,8 @@
       ],
       "summary": true,
       "introduced": "2024-07-22",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "ultra_miracle_juggler",
@@ -377,7 +391,8 @@
       "note": "ボーナス確率のみ",
       "summary": true,
       "introduced": "2024-12-02",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "king_hanahana_30",
@@ -403,7 +418,8 @@
       "note": "ボーナス確率とREG終了時ランプ・検定切れ(2026-03)",
       "summary": true,
       "introduced": "2023-03-20",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "dragon_hanahana_senko_30",
@@ -430,7 +446,8 @@
       "note": "ボーナス確率とREG終了時ランプ",
       "summary": true,
       "introduced": "2023-12-18",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "star_hanahana_30",
@@ -456,7 +473,8 @@
       "note": "ボーナス確率とREG終了時ランプ",
       "summary": true,
       "introduced": "2025-01-06",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "hanahana_houoh_tensho_30",
@@ -483,7 +501,8 @@
       "note": "ボーナス確率のみ・検定切れ(2025-01)",
       "summary": true,
       "introduced": "2022-01-24",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "smaslo_monkey_turn_v",
@@ -508,7 +527,8 @@
       "note": "AT初当り確率のみ",
       "summary": true,
       "introduced": "2023-12-04",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "disc_up_2",
@@ -531,7 +551,8 @@
       "note": "検定切れ(2025-01)",
       "summary": true,
       "introduced": "2022-01-24",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "disc_up_ultraremix",
@@ -554,7 +575,8 @@
       ],
       "summary": true,
       "introduced": "2025-01-20",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "fujiko_bt",
@@ -578,7 +600,8 @@
       ],
       "summary": true,
       "introduced": "2025-12-22",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "kerotto_5_bt",
@@ -602,7 +625,8 @@
       ],
       "summary": true,
       "introduced": "2026-07-06",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "smaslo_hokuto",
@@ -626,7 +650,8 @@
       "note": "初当りと小役確率、確定系の示唆・検定切れ(2026-04)",
       "summary": true,
       "introduced": "2023-04-03",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "smaslo_kabaneri_unato",
@@ -652,7 +677,8 @@
       "note": "初当りと下段ベル、確定系の示唆",
       "summary": true,
       "introduced": "2026-03-02",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "tokyo_ghoul",
@@ -678,7 +704,8 @@
       "note": "初当り確率と確定系の示唆",
       "summary": true,
       "introduced": "2025-02-03",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "lycoris_recoil",
@@ -703,7 +730,8 @@
       "note": "初当り確率と確定系の示唆",
       "summary": true,
       "introduced": "2026-09-07",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "hokuto_tensei_2",
@@ -729,7 +757,8 @@
       "note": "初当り確率と確定系の示唆",
       "summary": true,
       "introduced": "2026-01-05",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "sengoku_otome_5",
@@ -754,7 +783,8 @@
       "note": "初当り確率と確定系の示唆",
       "summary": true,
       "introduced": "2026-06-08",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "monhun_rise_sunbreak",
@@ -780,7 +810,8 @@
       "note": "初当り確率と確定系の示唆",
       "summary": true,
       "introduced": "2026-10-05",
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "my_juggler_6",
@@ -808,7 +839,8 @@
       "note": "ボーナス確率のみ",
       "introduced": "2026-10-05",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "new_king_hanahana_v30",
@@ -836,7 +868,8 @@
       "note": "ボーナス確率のみ・設定Vは「設定5」と表示",
       "introduced": "2026-01-05",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "smart_dragon_hanahana_senko",
@@ -864,7 +897,8 @@
       "note": "ボーナス確率とREG終了時ランプ(-30版と同じ数値)",
       "introduced": "2024-03-18",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "smart_star_hanahana",
@@ -891,7 +925,8 @@
       "note": "ボーナス確率とREG終了時ランプ(-30版と同じ数値)",
       "introduced": "2025-01-20",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-16"
     },
     {
       "id": "smaslo_takoslot",
@@ -913,7 +948,8 @@
       ],
       "introduced": "2026-09-07",
       "summary": true,
-      "ocr": true
+      "ocr": true,
+      "added": "2026-11-18"
     },
     {
       "id": "sao2",
@@ -939,7 +975,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2026-06-08",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "enen_2",
@@ -965,7 +1002,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2026-02-02",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "seiya_ougon",
@@ -991,7 +1029,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2026-11-02",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "gojieva_2",
@@ -1017,7 +1056,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2026-11-02",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "valvrave_2",
@@ -1042,7 +1082,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2025-11-04",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "toaru_index_2",
@@ -1068,7 +1109,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2026-08-03",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "smaslo_hokuto_muso",
@@ -1094,7 +1136,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2024-07-08",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "smaslo_monhun_rise",
@@ -1120,7 +1163,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2024-11-18",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "smart_cho_hanamatsuri",
@@ -1145,7 +1189,8 @@
       ],
       "introduced": "2024-11-18",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "lupin_daikoukai",
@@ -1171,7 +1216,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2024-12-02",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "midori_don_revival",
@@ -1197,7 +1243,8 @@
       "note": "初当り確率と確定系の示唆はカウンタで数える",
       "introduced": "2025-05-07",
       "summary": true,
-      "ocr": true
+      "ocr": true,
+      "added": "2026-11-18"
     },
     {
       "id": "zenigata_5",
@@ -1222,7 +1269,8 @@
       "note": "初当り確率と確定系の示唆",
       "introduced": "2025-10-06",
       "summary": true,
-      "ocr": false
+      "ocr": false,
+      "added": "2026-11-18"
     },
     {
       "id": "alex_bright",
@@ -1244,7 +1292,8 @@
       ],
       "introduced": "2025-07-07",
       "summary": true,
-      "ocr": true
+      "ocr": true,
+      "added": "2026-11-27"
     }
   ]
 }
