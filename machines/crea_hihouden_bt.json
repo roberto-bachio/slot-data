@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "crea_hihouden_bt",
+  "name": "クレアの秘宝伝 ～はじまりの扉と太陽の石～ ボーナストリガーver.",
+  "maker": "大都技研",
+  "ocrTitles": [],
+  "settings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "payout": {
+    "1": 98.1,
+    "2": 99.2,
+    "3": 101.2,
+    "4": 103.7,
+    "5": 106.6,
+    "6": 112.3
+  },
+  "counters": [
+    {
+      "id": "totalGames",
+      "label": "総ゲーム数",
+      "section": "基本情報"
+    },
+    {
+      "id": "bb",
+      "label": "BB回数",
+      "section": "通常時",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "rb",
+      "label": "RB回数",
+      "section": "通常時",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "bell",
+      "label": "ベル",
+      "section": "通常時",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "cherry",
+      "label": "チェリー",
+      "section": "通常時",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "chance",
+      "label": "チャンス目",
+      "section": "通常時",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "suika",
+      "label": "スイカ",
+      "section": "通常時",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "suberiSuika",
+      "label": "滑りスイカ",
+      "section": "通常時",
+      "rateBase": "totalGames"
+    },
+    {
+      "id": "cr2",
+      "label": "コパンダトロフィー 銅",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "cr3",
+      "label": "コパンダトロフィー 銀",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "cr4",
+      "label": "コパンダトロフィー 金・REG中カード 赤・REG中カード 銀と金のみ",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "cr5",
+      "label": "コパンダトロフィー イナズマ",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "cr6",
+      "label": "コパンダトロフィー 虹・REG中カード 赤2回",
+      "section": "示唆(確定系)"
+    }
+  ],
+  "modes": [
+    {
+      "id": "normal",
+      "name": "通常時",
+      "groups": [
+        {
+          "id": "bonus",
+          "name": "ボーナス確率",
+          "trials": {
+            "plus": [
+              "totalGames"
+            ]
+          },
+          "note": "分母は総ゲーム数",
+          "outcomes": [
+            {
+              "counter": "bb",
+              "denoms": {
+                "1": 299.3,
+                "2": 293.9,
+                "3": 284.9,
+                "4": 274.2,
+                "5": 262.1,
+                "6": 240.1
+              }
+            },
+            {
+              "counter": "rb",
+              "denoms": {
+                "1": 383.3,
+                "2": 376.6,
+                "3": 358.1,
+                "4": 334.4,
+                "5": 299.3,
+                "6": 247.3
+              }
+            }
+          ]
+        },
+        {
+          "id": "k_bell",
+          "name": "ベル",
+          "trials": {
+            "plus": [
+              "totalGames"
+            ]
+          },
+          "note": "分母は総ゲーム数",
+          "outcomes": [
+            {
+              "counter": "bell",
+              "denoms": {
+                "1": 5.98,
+                "2": 5.9,
+                "3": 5.81,
+                "4": 5.73,
+                "5": 5.69,
+                "6": 5.63
+              }
+            }
+          ]
+        },
+        {
+          "id": "k_cherry",
+          "name": "チェリー",
+          "trials": {
+            "plus": [
+              "totalGames"
+            ]
+          },
+          "note": "分母は総ゲーム数",
+          "outcomes": [
+            {
+              "counter": "cherry",
+              "denoms": {
+                "1": 91.0,
+                "2": 90.6,
+                "3": 89.5,
+                "4": 89.0,
+                "5": 87.5,
+                "6": 86.1
+              }
+            }
+          ]
+        },
+        {
+          "id": "k_chance",
+          "name": "チャンス目",
+          "trials": {
+            "plus": [
+              "totalGames"
+            ]
+          },
+          "note": "分母は総ゲーム数",
+          "outcomes": [
+            {
+              "counter": "chance",
+              "denoms": {
+                "1": 46.5,
+                "2": 46.4,
+                "3": 46.2,
+                "4": 45.7,
+                "5": 45.1,
+                "6": 43.9
+              }
+            }
+          ]
+        },
+        {
+          "id": "k_suika",
+          "name": "スイカ",
+          "trials": {
+            "plus": [
+              "totalGames"
+            ]
+          },
+          "note": "分母は総ゲーム数",
+          "outcomes": [
+            {
+              "counter": "suika",
+              "denoms": {
+                "1": 99.0,
+                "2": 96.4,
+                "3": 92.8,
+                "4": 89.8,
+                "5": 86.9,
+                "6": 84.1
+              }
+            }
+          ]
+        },
+        {
+          "id": "k_suberiSuika",
+          "name": "滑りスイカ",
+          "trials": {
+            "plus": [
+              "totalGames"
+            ]
+          },
+          "note": "分母は総ゲーム数",
+          "outcomes": [
+            {
+              "counter": "suberiSuika",
+              "denoms": {
+                "1": 286.2,
+                "2": 280.1,
+                "3": 270.8,
+                "4": 263.2,
+                "5": 256.0,
+                "6": 250.1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hints": [
+    {
+      "counter": "cr2",
+      "name": "コパンダトロフィー 銅",
+      "meaning": "設定2以上",
+      "excludes": [
+        1
+      ]
+    },
+    {
+      "counter": "cr3",
+      "name": "コパンダトロフィー 銀",
+      "meaning": "設定3以上",
+      "excludes": [
+        1,
+        2
+      ]
+    },
+    {
+      "counter": "cr4",
+      "name": "コパンダトロフィー 金・REG中カード 赤・REG中カード 銀と金のみ",
+      "meaning": "設定4以上",
+      "excludes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "counter": "cr5",
+      "name": "コパンダトロフィー イナズマ",
+      "meaning": "設定5以上",
+      "excludes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "counter": "cr6",
+      "name": "コパンダトロフィー 虹・REG中カード 赤2回",
+      "meaning": "設定6",
+      "excludes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "title": "BB回数",
+      "category": "ボーナス",
+      "detail": "設定1 1/299.3・設定2 1/293.9・設定3 1/284.9・設定4 1/274.2・設定5 1/262.1・設定6 1/240.1",
+      "support": "yes",
+      "note": "分母は総ゲーム数",
+      "counters": [
+        "bb"
+      ],
+      "reliability": "official"
+    },
+    {
+      "title": "RB回数",
+      "category": "ボーナス",
+      "detail": "設定1 1/383.3・設定2 1/376.6・設定3 1/358.1・設定4 1/334.4・設定5 1/299.3・設定6 1/247.3",
+      "support": "yes",
+      "note": "分母は総ゲーム数",
+      "counters": [
+        "rb"
+      ],
+      "reliability": "official"
+    },
+    {
+      "title": "ベル",
+      "category": "通常時 小役",
+      "detail": "設定1 1/5.98・設定2 1/5.9・設定3 1/5.81・設定4 1/5.73・設定5 1/5.69・設定6 1/5.63",
+      "support": "yes",
+      "note": "分母は総ゲーム数",
+      "counters": [
+        "bell"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "チェリー",
+      "category": "通常時 小役",
+      "detail": "設定1 1/91.0・設定2 1/90.6・設定3 1/89.5・設定4 1/89.0・設定5 1/87.5・設定6 1/86.1",
+      "support": "yes",
+      "note": "分母は総ゲーム数",
+      "counters": [
+        "cherry"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "チャンス目",
+      "category": "通常時 小役",
+      "detail": "設定1 1/46.5・設定2 1/46.4・設定3 1/46.2・設定4 1/45.7・設定5 1/45.1・設定6 1/43.9",
+      "support": "yes",
+      "note": "分母は総ゲーム数",
+      "counters": [
+        "chance"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "スイカ",
+      "category": "通常時 小役",
+      "detail": "設定1 1/99.0・設定2 1/96.4・設定3 1/92.8・設定4 1/89.8・設定5 1/86.9・設定6 1/84.1",
+      "support": "yes",
+      "note": "分母は総ゲーム数",
+      "counters": [
+        "suika"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "滑りスイカ",
+      "category": "通常時 小役",
+      "detail": "設定1 1/286.2・設定2 1/280.1・設定3 1/270.8・設定4 1/263.2・設定5 1/256.0・設定6 1/250.1",
+      "support": "yes",
+      "note": "分母は総ゲーム数",
+      "counters": [
+        "suberiSuika"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "確定系の示唆",
+      "category": "示唆",
+      "detail": "コパンダトロフィー 銅→設定2以上・コパンダトロフィー 銀→設定3以上・コパンダトロフィー 金・REG中カード 赤・REG中カード 銀と金のみ→設定4以上・コパンダトロフィー イナズマ→設定5以上・コパンダトロフィー 虹・REG中カード 赤2回→設定6",
+      "support": "yes",
+      "note": "出現した回数をカウンタで数える(2サイトで同じ内容を確認)",
+      "counters": [
+        "cr2",
+        "cr3",
+        "cr4",
+        "cr5",
+        "cr6"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "チェリー・チャンス目・スイカからのボーナス同時当選",
+      "category": "そのほか",
+      "detail": "高設定ほど同時当選しやすい(特にチェリー+RB)",
+      "support": "no",
+      "note": "台で見分けられない内訳を含むため未対応"
+    },
+    {
+      "title": "ピラミッド揃い・確定チェリー",
+      "category": "そのほか",
+      "detail": "高設定ほど出やすい",
+      "support": "no",
+      "note": "一部の設定の値が1サイトにしかないため未対応"
+    },
+    {
+      "title": "BT中のハズレ",
+      "category": "そのほか",
+      "detail": "設定1 1/420.1・設定4 1/30.0",
+      "support": "no",
+      "note": "全設定の値がそろっていないため未対応"
+    },
+    {
+      "title": "BB終了画面のスタンプ・REG中カード 銀/金",
+      "category": "そのほか",
+      "detail": "偶数・高設定を示唆",
+      "support": "no",
+      "note": "期待度の示唆で「設定N以上」の確定ではないため未対応"
+    },
+    {
+      "title": "機械割",
+      "category": "参考",
+      "detail": "設定1 98.1%・設定2 99.2%・設定3 101.2%・設定4 103.7%・設定5 106.6%・設定6 112.3%",
+      "support": "yes",
+      "note": "判別結果の期待機械割の表示に使う",
+      "reliability": "official"
+    }
+  ],
+  "summaryUpdated": "2026-12-13"
+}

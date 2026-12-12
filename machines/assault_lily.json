@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "id": "assault_lily",
+  "name": "L アサルトリリィ",
+  "maker": "Spiky",
+  "ocrTitles": [],
+  "settings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "payout": {
+    "1": 97.5,
+    "2": 98.8,
+    "3": 100.5,
+    "4": 104.3,
+    "5": 107.8,
+    "6": 112.5
+  },
+  "counters": [
+    {
+      "id": "normalGames",
+      "label": "通常時ゲーム数",
+      "section": "基本情報"
+    },
+    {
+      "id": "firstHit",
+      "label": "初当り(合算)",
+      "section": "通常時",
+      "rateBase": "normalGames"
+    },
+    {
+      "id": "atHit",
+      "label": "AT初当り",
+      "section": "通常時",
+      "rateBase": "normalGames"
+    },
+    {
+      "id": "alNot1",
+      "label": "チケット 黒",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "al2",
+      "label": "AT終了画面 梨璃＆夢結(紫背景)・PUSHボイス ミリアム",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "alEven",
+      "label": "獲得枚数 246枚・PUSHボイス 百由",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "al4",
+      "label": "ルーン解析予告 星4・獲得枚数 456枚・AT終了画面 梨璃＆夢結(金背景)",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "al5",
+      "label": "ルーン解析予告 星5・獲得枚数 555枚・AT終了画面 梨璃＆夢結(柄背景)・PUSHボイス 美鈴",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "al6",
+      "label": "チケット 虹・ラムネ予告 虹・獲得枚数 666枚・AT終了画面 ミニキャラ(虹背景)・PUSHボイス 結梨",
+      "section": "示唆(確定系)"
+    }
+  ],
+  "modes": [
+    {
+      "id": "normal",
+      "name": "通常時",
+      "groups": [
+        {
+          "id": "hit",
+          "name": "初当り",
+          "trials": {
+            "plus": [
+              "normalGames"
+            ]
+          },
+          "note": "ボーナス・ATの合算。分母は通常時のゲーム数(AT中は含めない)",
+          "outcomes": [
+            {
+              "counter": "firstHit",
+              "denoms": {
+                "1": 273.4,
+                "2": 266.6,
+                "3": 257.0,
+                "4": 243.5,
+                "5": 232.3,
+                "6": 220.6
+              }
+            }
+          ]
+        },
+        {
+          "id": "at",
+          "name": "AT初当り",
+          "trials": {
+            "plus": [
+              "normalGames"
+            ]
+          },
+          "note": "AT「アサルトリリィラッシュ」。初当り(ボーナス・AT)と重なる部分がある",
+          "outcomes": [
+            {
+              "counter": "atHit",
+              "denoms": {
+                "1": 417.7,
+                "2": 401.0,
+                "3": 377.4,
+                "4": 345.9,
+                "5": 320.4,
+                "6": 296.8
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hints": [
+    {
+      "counter": "alNot1",
+      "name": "チケット 黒",
+      "meaning": "設定1以外",
+      "excludes": [
+        1
+      ]
+    },
+    {
+      "counter": "al2",
+      "name": "AT終了画面 梨璃＆夢結(紫背景)・PUSHボイス ミリアム",
+      "meaning": "設定2以上",
+      "excludes": [
+        1
+      ]
+    },
+    {
+      "counter": "alEven",
+      "name": "獲得枚数 246枚・PUSHボイス 百由",
+      "meaning": "設定1・3・5以外",
+      "excludes": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "counter": "al4",
+      "name": "ルーン解析予告 星4・獲得枚数 456枚・AT終了画面 梨璃＆夢結(金背景)",
+      "meaning": "設定4以上",
+      "excludes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "counter": "al5",
+      "name": "ルーン解析予告 星5・獲得枚数 555枚・AT終了画面 梨璃＆夢結(柄背景)・PUSHボイス 美鈴",
+      "meaning": "設定5以上",
+      "excludes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "counter": "al6",
+      "name": "チケット 虹・ラムネ予告 虹・獲得枚数 666枚・AT終了画面 ミニキャラ(虹背景)・PUSHボイス 結梨",
+      "meaning": "設定6",
+      "excludes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "title": "初当り(合算)",
+      "category": "ボーナス・AT",
+      "detail": "設定1 1/273.4・設定2 1/266.6・設定3 1/257.0・設定4 1/243.5・設定5 1/232.3・設定6 1/220.6",
+      "support": "yes",
+      "note": "ボーナス・ATの合算。分母は通常時のゲーム数(AT中は含めない)",
+      "counters": [
+        "firstHit"
+      ],
+      "reliability": "official"
+    },
+    {
+      "title": "AT初当り",
+      "category": "通常時",
+      "detail": "設定1 1/417.7・設定2 1/401.0・設定3 1/377.4・設定4 1/345.9・設定5 1/320.4・設定6 1/296.8",
+      "support": "yes",
+      "note": "AT「アサルトリリィラッシュ」。初当り(ボーナス・AT)と重なる部分がある",
+      "counters": [
+        "atHit"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "確定系の示唆",
+      "category": "示唆",
+      "detail": "チケット 黒→設定1以外・AT終了画面 梨璃＆夢結(紫背景)・PUSHボイス ミリアム→設定2以上・獲得枚数 246枚・PUSHボイス 百由→設定1・3・5以外・ルーン解析予告 星4・獲得枚数 456枚・AT終了画面 梨璃＆夢結(金背景)→設定4以上・ルーン解析予告 星5・獲得枚数 555枚・AT終了画面 梨璃＆夢結(柄背景)・PUSHボイス 美鈴→設定5以上・チケット 虹・ラムネ予告 虹・獲得枚数 666枚・AT終了画面 ミニキャラ(虹背景)・PUSHボイス 結梨→設定6",
+      "support": "yes",
+      "note": "出現した回数をカウンタで数える(2サイトで同じ内容を確認)",
+      "counters": [
+        "alNot1",
+        "al2",
+        "alEven",
+        "al4",
+        "al5",
+        "al6"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "リフレインモード移行率",
+      "category": "そのほか",
+      "detail": "高設定ほど移行しやすい(数値は調査中)",
+      "support": "no",
+      "note": "数値が出ていないため未対応"
+    },
+    {
+      "title": "アイキャッチ・ボーナス中のチャンス予告・ボーナス終了画面・PUSHボイス(黄・緑・赤)",
+      "category": "そのほか",
+      "detail": "奇数/偶数・高設定を示唆",
+      "support": "no",
+      "note": "期待度の示唆で「設定N以上」の確定ではないため未対応"
+    },
+    {
+      "title": "ナミちゃんトロフィー",
+      "category": "そのほか",
+      "detail": "銅=設定2以上〜虹=設定6",
+      "support": "no",
+      "note": "1つの解析サイトでしか確認できないため未対応"
+    },
+    {
+      "title": "機械割",
+      "category": "参考",
+      "detail": "設定1 97.5%・設定2 98.8%・設定3 100.5%・設定4 104.3%・設定5 107.8%・設定6 112.5%",
+      "support": "yes",
+      "note": "判別結果の期待機械割の表示に使う",
+      "reliability": "official"
+    }
+  ],
+  "summaryUpdated": "2026-12-13"
+}

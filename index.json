@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-18",
+  "updated": "2026-12-13",
   "machines": [
     {
       "id": "smaslo_hanabi",
@@ -1294,6 +1294,193 @@
       "summary": true,
       "ocr": true,
       "added": "2026-11-27"
+    },
+    {
+      "id": "twin_angel_2",
+      "name": "スマスロ 快盗天使ツインエンジェル2",
+      "maker": "サミー",
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "file": "machines/twin_angel_2.json",
+      "version": 1,
+      "ocrVerified": false,
+      "keywords": [
+        "ツインエンジェル",
+        "ツインエンジェル2",
+        "ツイン2",
+        "快盗天使",
+        "ついんえんじぇる"
+      ],
+      "introduced": "2026-12-07",
+      "added": "2026-12-13",
+      "ocr": false,
+      "summary": true
+    },
+    {
+      "id": "assault_lily",
+      "name": "L アサルトリリィ",
+      "maker": "Spiky",
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "file": "machines/assault_lily.json",
+      "version": 1,
+      "ocrVerified": false,
+      "keywords": [
+        "アサルトリリィ",
+        "リリィ",
+        "あさるとりりぃ"
+      ],
+      "note": "初当り確率と確定系の示唆",
+      "introduced": "2026-12-07",
+      "added": "2026-12-13",
+      "ocr": false,
+      "summary": true
+    },
+    {
+      "id": "zegapain_etr",
+      "name": "スマスロゼーガペインETR",
+      "maker": "山佐ネクスト",
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "file": "machines/zegapain_etr.json",
+      "version": 1,
+      "ocrVerified": false,
+      "keywords": [
+        "ゼーガペイン",
+        "ゼーガ",
+        "ETR",
+        "ぜーがぺいん"
+      ],
+      "note": "初当り確率と確定系の示唆",
+      "introduced": "2026-12-07",
+      "added": "2026-12-13",
+      "ocr": false,
+      "summary": true
+    },
+    {
+      "id": "smaslo_jyuuou",
+      "name": "スマスロ 獣王",
+      "maker": "サミー",
+      "settings": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "file": "machines/smaslo_jyuuou.json",
+      "version": 1,
+      "ocrVerified": false,
+      "keywords": [
+        "獣王",
+        "じゅうおう",
+        "サバンナチャンス",
+        "サバチャン"
+      ],
+      "note": "初当り確率と確定系の示唆",
+      "introduced": "2026-10-05",
+      "added": "2026-12-13",
+      "ocr": false,
+      "summary": true
+    },
+    {
+      "id": "crea_hihouden_bt",
+      "name": "クレアの秘宝伝 ～はじまりの扉と太陽の石～ ボーナストリガーver.",
+      "maker": "大都技研",
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "file": "machines/crea_hihouden_bt.json",
+      "version": 1,
+      "ocrVerified": false,
+      "keywords": [
+        "クレア",
+        "クレアの秘宝伝",
+        "クレア秘宝伝",
+        "くれあ",
+        "ボーナストリガー"
+      ],
+      "introduced": "2025-09-08",
+      "added": "2026-12-13",
+      "ocr": false,
+      "summary": true
+    },
+    {
+      "id": "smaslo_hihouden",
+      "name": "スマスロ 秘宝伝",
+      "maker": "大都技研",
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "file": "machines/smaslo_hihouden.json",
+      "version": 1,
+      "ocrVerified": false,
+      "keywords": [
+        "秘宝伝",
+        "ひほうでん",
+        "スマスロ秘宝伝",
+        "伝説モード"
+      ],
+      "note": "初当り確率・ボーナス中のハズレと確定系の示唆",
+      "introduced": "2025-12-22",
+      "added": "2026-12-13",
+      "ocr": false,
+      "summary": true
+    },
+    {
+      "id": "konosuba_a",
+      "name": "A-SLOT+ この素晴らしい世界に祝福を!",
+      "maker": "サミー",
+      "settings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "file": "machines/konosuba_a.json",
+      "version": 1,
+      "ocrVerified": false,
+      "keywords": [
+        "このすば",
+        "このすばA",
+        "この素晴らしい世界に祝福を",
+        "めぐみん",
+        "アクア"
+      ],
+      "introduced": "2024-09-02",
+      "added": "2026-12-13",
+      "ocr": false,
+      "summary": true
     }
   ]
 }

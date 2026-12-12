@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "id": "smaslo_hihouden",
+  "name": "スマスロ 秘宝伝",
+  "maker": "大都技研",
+  "ocrTitles": [],
+  "settings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "payout": {},
+  "counters": [
+    {
+      "id": "normalGames",
+      "label": "通常時ゲーム数",
+      "section": "基本情報"
+    },
+    {
+      "id": "bonusGames",
+      "label": "ボーナス中ゲーム数",
+      "section": "ボーナス中"
+    },
+    {
+      "id": "bonusHit",
+      "label": "ボーナス初当り",
+      "section": "通常時",
+      "rateBase": "normalGames"
+    },
+    {
+      "id": "bonusHazure",
+      "label": "ボーナス中 ハズレ",
+      "section": "ボーナス中"
+    },
+    {
+      "id": "hhNot2",
+      "label": "RB中カード ベカン子(白)",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "hhNot3",
+      "label": "RB中カード ベカン子(赤)",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "hhNot4",
+      "label": "RB中カード ベカン子(黄)",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "hh2",
+      "label": "コパンダトロフィー 銅・RB中カード 巫女クレア",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "hh3",
+      "label": "コパンダトロフィー 銀",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "hhEven",
+      "label": "秘宝伝ニュース 2:46・獲得枚数 246",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "hh4",
+      "label": "コパンダトロフィー 金・RB中カード 浴衣クレア・秘宝伝ニュース 4:56・獲得枚数 456",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "hh5",
+      "label": "コパンダトロフィー イナズマ柄・RB中カード 小悪魔クレア",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "hh6",
+      "label": "コパンダトロフィー 虹・RB中カード サンタクレア・獲得枚数 666",
+      "section": "示唆(確定系)"
+    }
+  ],
+  "modes": [
+    {
+      "id": "normal",
+      "name": "通常時",
+      "groups": [
+        {
+          "id": "hit",
+          "name": "ボーナス初当り",
+          "trials": {
+            "plus": [
+              "normalGames"
+            ]
+          },
+          "note": "分母は通常時のゲーム数(AT中は含めない)",
+          "outcomes": [
+            {
+              "counter": "bonusHit",
+              "denoms": {
+                "1": 292.5,
+                "2": 271.4,
+                "3": 283.6,
+                "4": 257.5,
+                "5": 264.0,
+                "6": 246.0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus",
+      "name": "ボーナス中",
+      "groups": [
+        {
+          "id": "bonusHazure",
+          "name": "ボーナス中のハズレ",
+          "trials": {
+            "plus": [
+              "bonusGames"
+            ]
+          },
+          "note": "BB中・RB中共通。分母はボーナス中のゲーム数",
+          "outcomes": [
+            {
+              "counter": "bonusHazure",
+              "denoms": {
+                "1": 40.1,
+                "2": 37.8,
+                "3": 35.5,
+                "4": 33.4,
+                "5": 31.6,
+                "6": 29.9
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hints": [
+    {
+      "counter": "hhNot2",
+      "name": "RB中カード ベカン子(白)",
+      "meaning": "設定2以外",
+      "excludes": [
+        2
+      ]
+    },
+    {
+      "counter": "hhNot3",
+      "name": "RB中カード ベカン子(赤)",
+      "meaning": "設定3以外",
+      "excludes": [
+        3
+      ]
+    },
+    {
+      "counter": "hhNot4",
+      "name": "RB中カード ベカン子(黄)",
+      "meaning": "設定4以外",
+      "excludes": [
+        4
+      ]
+    },
+    {
+      "counter": "hh2",
+      "name": "コパンダトロフィー 銅・RB中カード 巫女クレア",
+      "meaning": "設定2以上",
+      "excludes": [
+        1
+      ]
+    },
+    {
+      "counter": "hh3",
+      "name": "コパンダトロフィー 銀",
+      "meaning": "設定3以上",
+      "excludes": [
+        1,
+        2
+      ]
+    },
+    {
+      "counter": "hhEven",
+      "name": "秘宝伝ニュース 2:46・獲得枚数 246",
+      "meaning": "設定1・3・5以外",
+      "excludes": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "counter": "hh4",
+      "name": "コパンダトロフィー 金・RB中カード 浴衣クレア・秘宝伝ニュース 4:56・獲得枚数 456",
+      "meaning": "設定4以上",
+      "excludes": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "counter": "hh5",
+      "name": "コパンダトロフィー イナズマ柄・RB中カード 小悪魔クレア",
+      "meaning": "設定5以上",
+      "excludes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "counter": "hh6",
+      "name": "コパンダトロフィー 虹・RB中カード サンタクレア・獲得枚数 666",
+      "meaning": "設定6",
+      "excludes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "title": "ボーナス初当り",
+      "category": "ボーナス・AT",
+      "detail": "設定1 1/292.5・設定2 1/271.4・設定3 1/283.6・設定4 1/257.5・設定5 1/264.0・設定6 1/246.0",
+      "support": "yes",
+      "note": "分母は通常時のゲーム数(AT中は含めない)",
+      "counters": [
+        "bonusHit"
+      ],
+      "reliability": "official"
+    },
+    {
+      "title": "ボーナス中 ハズレ",
+      "category": "ボーナス中",
+      "detail": "設定1 1/40.1・設定2 1/37.8・設定3 1/35.5・設定4 1/33.4・設定5 1/31.6・設定6 1/29.9",
+      "support": "yes",
+      "note": "BB中・RB中共通。分母はボーナス中のゲーム数",
+      "counters": [
+        "bonusHazure"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "確定系の示唆",
+      "category": "示唆",
+      "detail": "RB中カード ベカン子(白)→設定2以外・RB中カード ベカン子(赤)→設定3以外・RB中カード ベカン子(黄)→設定4以外・コパンダトロフィー 銅・RB中カード 巫女クレア→設定2以上・コパンダトロフィー 銀→設定3以上・秘宝伝ニュース 2:46・獲得枚数 246→設定1・3・5以外・コパンダトロフィー 金・RB中カード 浴衣クレア・秘宝伝ニュース 4:56・獲得枚数 456→設定4以上・コパンダトロフィー イナズマ柄・RB中カード 小悪魔クレア→設定5以上・コパンダトロフィー 虹・RB中カード サンタクレア・獲得枚数 666→設定6",
+      "support": "yes",
+      "note": "出現した回数をカウンタで数える(2サイトで同じ内容を確認)",
+      "counters": [
+        "hhNot2",
+        "hhNot3",
+        "hhNot4",
+        "hh2",
+        "hh3",
+        "hhEven",
+        "hh4",
+        "hh5",
+        "hh6"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "通常時のチェリー",
+      "category": "そのほか",
+      "detail": "高確率中以外で 設定1 1/54.7〜設定6 1/46.5",
+      "support": "no",
+      "note": "高確率中を除いて数える必要があり、状態が見えないため未対応"
+    },
+    {
+      "title": "チャンス目からの高確率当選・リプレイからの謎当たり・伝説モード移行",
+      "category": "そのほか",
+      "detail": "偶数・高設定ほど優遇",
+      "support": "no",
+      "note": "状態や契機ごとに数える必要があり、カウンタでの判別が難しいため未対応"
+    },
+    {
+      "title": "秘宝伝ニュース 1:40・獲得枚数 140",
+      "category": "そのほか",
+      "detail": "設定5が出やすい",
+      "support": "no",
+      "note": "期待度の示唆で「設定N以上」の確定ではないため未対応"
+    }
+  ],
+  "summaryUpdated": "2026-12-13"
+}

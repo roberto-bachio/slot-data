@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "id": "smaslo_jyuuou",
+  "name": "スマスロ 獣王",
+  "maker": "サミー",
+  "ocrTitles": [],
+  "settings": [
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "payout": {
+    "1": 97.8,
+    "2": 98.7,
+    "4": 105.6,
+    "5": 108.6,
+    "6": 114.3
+  },
+  "counters": [
+    {
+      "id": "normalGames",
+      "label": "通常時ゲーム数",
+      "section": "基本情報"
+    },
+    {
+      "id": "mgRight",
+      "label": "マングース 右向き",
+      "section": "BIG中"
+    },
+    {
+      "id": "atHit",
+      "label": "AT初当り",
+      "section": "通常時",
+      "rateBase": "normalGames"
+    },
+    {
+      "id": "mgLeft",
+      "label": "マングース 左向き",
+      "section": "BIG中"
+    },
+    {
+      "id": "jo2",
+      "label": "サミートロフィー 銅",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "jo4",
+      "label": "サミートロフィー 金",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "jo5",
+      "label": "サミートロフィー キリン柄",
+      "section": "示唆(確定系)"
+    },
+    {
+      "id": "jo6",
+      "label": "サミートロフィー 虹",
+      "section": "示唆(確定系)"
+    }
+  ],
+  "modes": [
+    {
+      "id": "normal",
+      "name": "通常時",
+      "groups": [
+        {
+          "id": "hit",
+          "name": "AT初当り",
+          "trials": {
+            "plus": [
+              "normalGames"
+            ]
+          },
+          "note": "AT「サバンナチャンス」。SC後29Gの当選を除く。分母は通常時のゲーム数(AT中は含めない)",
+          "outcomes": [
+            {
+              "counter": "atHit",
+              "denoms": {
+                "1": 326.5,
+                "2": 321.6,
+                "4": 295.8,
+                "5": 287.6,
+                "6": 279.7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "big",
+      "name": "BIG中",
+      "groups": [
+        {
+          "id": "mongoose",
+          "name": "マングースの向き",
+          "trials": {
+            "plus": [
+              "mgLeft",
+              "mgRight"
+            ]
+          },
+          "note": "BIG中ラスト5Gのマングース。分母は見た回数(左右の合計)",
+          "outcomes": [
+            {
+              "counter": "mgLeft",
+              "asPercent": true,
+              "denoms": {
+                "1": 1.6667,
+                "2": 2.5,
+                "4": 2.5,
+                "5": 1.6667,
+                "6": 2.0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hints": [
+    {
+      "counter": "jo2",
+      "name": "サミートロフィー 銅",
+      "meaning": "設定2以上",
+      "excludes": [
+        1
+      ]
+    },
+    {
+      "counter": "jo4",
+      "name": "サミートロフィー 金",
+      "meaning": "設定4以上",
+      "excludes": [
+        1,
+        2
+      ]
+    },
+    {
+      "counter": "jo5",
+      "name": "サミートロフィー キリン柄",
+      "meaning": "設定5以上",
+      "excludes": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "counter": "jo6",
+      "name": "サミートロフィー 虹",
+      "meaning": "設定6",
+      "excludes": [
+        1,
+        2,
+        4,
+        5
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "title": "AT初当り",
+      "category": "ボーナス・AT",
+      "detail": "設定1 1/326.5・設定2 1/321.6・設定4 1/295.8・設定5 1/287.6・設定6 1/279.7",
+      "support": "yes",
+      "note": "AT「サバンナチャンス」。SC後29Gの当選を除く。分母は通常時のゲーム数(AT中は含めない)",
+      "counters": [
+        "atHit"
+      ],
+      "reliability": "official"
+    },
+    {
+      "title": "マングース 左向き",
+      "category": "BIG中",
+      "detail": "設定1 60.0%・設定2 40.0%・設定4 40.0%・設定5 60.0%・設定6 50.0%",
+      "support": "yes",
+      "note": "BIG中ラスト5Gのマングース。分母は見た回数(左右の合計)",
+      "counters": [
+        "mgLeft"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "確定系の示唆",
+      "category": "示唆",
+      "detail": "サミートロフィー 銅→設定2以上・サミートロフィー 金→設定4以上・サミートロフィー キリン柄→設定5以上・サミートロフィー 虹→設定6",
+      "support": "yes",
+      "note": "出現した回数をカウンタで数える(2サイトで同じ内容を確認)",
+      "counters": [
+        "jo2",
+        "jo4",
+        "jo5",
+        "jo6"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "チェリー・レアリプレイからのSC高確移行、チャンス目からのAT直撃",
+      "category": "そのほか",
+      "detail": "高設定ほど優遇",
+      "support": "no",
+      "note": "状態や契機ごとに数える必要があり、カウンタでの判別が難しいため未対応"
+    },
+    {
+      "title": "謎高確・偶数百ゲームでの高確移行",
+      "category": "そのほか",
+      "detail": "高設定ほど優遇(数値は一部のみ)",
+      "support": "no",
+      "note": "全設定の値がそろっていないため未対応"
+    },
+    {
+      "title": "青サバ中のBGM「白鳥の湖」",
+      "category": "そのほか",
+      "detail": "設定2以上を示唆",
+      "support": "no",
+      "note": "期待度の示唆で「設定N以上」の確定ではないため未対応"
+    },
+    {
+      "title": "機械割",
+      "category": "参考",
+      "detail": "設定1 97.8%・設定2 98.7%・設定4 105.6%・設定5 108.6%・設定6 114.3%",
+      "support": "yes",
+      "note": "判別結果の期待機械割の表示に使う",
+      "reliability": "official"
+    }
+  ],
+  "summaryUpdated": "2026-12-13"
+}

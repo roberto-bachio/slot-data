@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "id": "zegapain_etr",
+  "name": "スマスロゼーガペインETR",
+  "maker": "山佐ネクスト",
+  "ocrTitles": [],
+  "settings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "payout": {
+    "1": 97.5,
+    "2": 98.8,
+    "3": 100.7,
+    "4": 104.5,
+    "5": 109.4,
+    "6": 112.5
+  },
+  "counters": [
+    {
+      "id": "normalGames",
+      "label": "通常時ゲーム数",
+      "section": "基本情報"
+    },
+    {
+      "id": "bonusHit",
+      "label": "ボーナス初当り",
+      "section": "通常時",
+      "rateBase": "normalGames"
+    },
+    {
+      "id": "czHit",
+      "label": "CZ初当り",
+      "section": "通常時",
+      "rateBase": "normalGames"
+    },
+    {
+      "id": "episode",
+      "label": "エピソード当選",
+      "section": "通常時",
+      "rateBase": "normalGames"
+    }
+  ],
+  "modes": [
+    {
+      "id": "normal",
+      "name": "通常時",
+      "groups": [
+        {
+          "id": "hit",
+          "name": "ボーナス初当り",
+          "trials": {
+            "plus": [
+              "normalGames"
+            ]
+          },
+          "note": "分母は通常時のゲーム数(AT中は含めない)",
+          "outcomes": [
+            {
+              "counter": "bonusHit",
+              "denoms": {
+                "1": 323.9,
+                "2": 313.6,
+                "3": 296.0,
+                "4": 276.8,
+                "5": 256.9,
+                "6": 248.8
+              }
+            }
+          ]
+        },
+        {
+          "id": "cz",
+          "name": "CZ初当り",
+          "trials": {
+            "plus": [
+              "normalGames"
+            ]
+          },
+          "note": "CZ「シズノ覚醒ゾーン」。分母は通常時のゲーム数(AT中は含めない)",
+          "outcomes": [
+            {
+              "counter": "czHit",
+              "denoms": {
+                "1": 159.4,
+                "2": 156.8,
+                "3": 150.1,
+                "4": 144.9,
+                "5": 138.9,
+                "6": 136.0
+              }
+            }
+          ]
+        },
+        {
+          "id": "episode",
+          "name": "通常時エピソード",
+          "trials": {
+            "plus": [
+              "normalGames"
+            ]
+          },
+          "note": "チャンス目・強チェリーなどから当選。初当り(ボーナス・AT)と重なる部分がある",
+          "outcomes": [
+            {
+              "counter": "episode",
+              "denoms": {
+                "1": 28150,
+                "2": 18766,
+                "3": 18766,
+                "4": 9025,
+                "5": 7778,
+                "6": 6834
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "hints": [],
+  "summary": [
+    {
+      "title": "ボーナス初当り",
+      "category": "ボーナス・AT",
+      "detail": "設定1 1/323.9・設定2 1/313.6・設定3 1/296.0・設定4 1/276.8・設定5 1/256.9・設定6 1/248.8",
+      "support": "yes",
+      "note": "分母は通常時のゲーム数(AT中は含めない)",
+      "counters": [
+        "bonusHit"
+      ],
+      "reliability": "official"
+    },
+    {
+      "title": "CZ初当り",
+      "category": "CZ",
+      "detail": "設定1 1/159.4・設定2 1/156.8・設定3 1/150.1・設定4 1/144.9・設定5 1/138.9・設定6 1/136.0",
+      "support": "yes",
+      "note": "CZ「シズノ覚醒ゾーン」。分母は通常時のゲーム数(AT中は含めない)",
+      "counters": [
+        "czHit"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "エピソード当選",
+      "category": "通常時",
+      "detail": "設定1 1/28150・設定2 1/18766・設定3 1/18766・設定4 1/9025・設定5 1/7778・設定6 1/6834",
+      "support": "yes",
+      "note": "チャンス目・強チェリーなどから当選。初当り(ボーナス・AT)と重なる部分がある",
+      "counters": [
+        "episode"
+      ],
+      "reliability": "matched"
+    },
+    {
+      "title": "エピソードの種類",
+      "category": "そのほか",
+      "detail": "幻体=偶数・ウェットダメージ=設定3/5・森羅万象=設定6などが出やすい",
+      "support": "no",
+      "note": "期待度の示唆で「設定N以上」の確定ではないため未対応"
+    },
+    {
+      "title": "ゼーガ目からの確定シズノ覚醒ゾーン・エピソード",
+      "category": "そのほか",
+      "detail": "高設定濃厚(設定の数字は示されていない)",
+      "support": "no",
+      "note": "「設定N以上」が決まらないため未対応"
+    },
+    {
+      "title": "ケロットトロフィー",
+      "category": "そのほか",
+      "detail": "銅=設定2以上〜レインボー=設定6",
+      "support": "no",
+      "note": "1つの解析サイトでしか確認できないため未対応"
+    },
+    {
+      "title": "リプレイ連続時の高確移行・レア役後の昇格率",
+      "category": "そのほか",
+      "detail": "設定1の値だけ判明",
+      "support": "no",
+      "note": "状態や契機ごとに数える必要があり、カウンタでの判別が難しいため未対応"
+    },
+    {
+      "title": "機械割",
+      "category": "参考",
+      "detail": "設定1 97.5%・設定2 98.8%・設定3 100.7%・設定4 104.5%・設定5 109.4%・設定6 112.5%",
+      "support": "yes",
+      "note": "判別結果の期待機械割の表示に使う",
+      "reliability": "official"
+    }
+  ],
+  "summaryUpdated": "2026-12-13"
+}
